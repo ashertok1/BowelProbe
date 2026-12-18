@@ -722,6 +722,12 @@
         },
         {
           "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
           "label": "STANDARD",
           "name": "STANDARD",
           "show": false
