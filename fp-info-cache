@@ -1,4 +1,4 @@
-25323004492273897
+25335587935539208
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -392,6 +392,13 @@ AO3407A
 3
 3
 BowelProbe
+AP63205WU-7
+
+AP63205WU-7 
+0
+6
+6
+BowelProbe
 ATmega328P
 
 ATMEGA328P-MUR 
@@ -441,6 +448,13 @@ Cap0.1uF
 2
 2
 BowelProbe
+Cap0.1uF_5V
+
+
+0
+2
+2
+BowelProbe
 Cap1nF
 
 C0603C102J5RACTU 
@@ -449,6 +463,13 @@ C0603C102J5RACTU
 2
 BowelProbe
 Cap1uF
+
+
+0
+2
+2
+BowelProbe
+Cap1uF_50V
 
 
 0
@@ -476,6 +497,13 @@ Cap4.7uF
 2
 2
 BowelProbe
+Cap4.7uF_50V
+
+
+0
+2
+2
+BowelProbe
 Cap10uF
 
 
@@ -486,6 +514,13 @@ BowelProbe
 Cap18pF
 
 C0603C180C5GACTU 
+0
+2
+2
+BowelProbe
+Cap22uF
+
+
 0
 2
 2
@@ -545,6 +580,13 @@ Inductor4.7uReplacement
 0
 4
 4
+BowelProbe
+Inductor4.7u_5V
+
+
+0
+2
+2
 BowelProbe
 Inductor10uH
 
@@ -762,6 +804,13 @@ TPS2116DRLR
 0
 8
 8
+BowelProbe
+TPS22919DCKR
+
+
+0
+6
+6
 BowelProbe
 microSD
 

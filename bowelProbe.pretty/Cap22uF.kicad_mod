@@ -1,0 +1,179 @@
+(footprint "Cap22uF"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.11 -1.95 0)
+		(layer "F.SilkS")
+		(uuid "5bfcf9e2-2887-4060-912c-bc9b7264ec41")
+		(effects
+			(font
+				(size 0.393701 0.393701)
+				(thickness 0.098425)
+			)
+		)
+	)
+	(property "Value" "CAPC3225X270N"
+		(at 0.89 1.95 0)
+		(layer "F.Fab")
+		(uuid "8c3b094e-ca37-4f7c-a652-517df236f549")
+		(effects
+			(font
+				(size 0.393701 0.393701)
+				(thickness 0.098425)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54efabb3-810a-48e3-a6b5-1872ce2e4efd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56066981-5aab-4902-b9dd-eb2076ad2773")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.26 -1.35)
+		(end 0.26 -1.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb001150-7953-4776-96ce-54177b385f1d")
+	)
+	(fp_line
+		(start -0.26 1.35)
+		(end 0.26 1.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6e67c93b-0a97-4e0e-92bb-6212563566a3")
+	)
+	(fp_line
+		(start -2.355 -1.608)
+		(end 2.355 -1.608)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2ac3e60a-b73b-4317-ad1b-af53964ae838")
+	)
+	(fp_line
+		(start -2.355 1.608)
+		(end -2.355 -1.608)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "57cf82c2-6736-4a9b-b567-ac39e847ce83")
+	)
+	(fp_line
+		(start -2.355 1.608)
+		(end 2.355 1.608)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "08db87d6-75c3-4447-bca5-b80e289ee44c")
+	)
+	(fp_line
+		(start 2.355 1.608)
+		(end 2.355 -1.608)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ae479e73-f32a-4078-a5dd-b9af555be800")
+	)
+	(fp_line
+		(start -1.75 1.35)
+		(end -1.75 -1.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ff78934-c671-4e14-a670-b6bf4281cc09")
+	)
+	(fp_line
+		(start 1.75 -1.35)
+		(end -1.75 -1.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "701f6ba3-28b0-4a17-80fc-27dad0d12774")
+	)
+	(fp_line
+		(start 1.75 1.35)
+		(end -1.75 1.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "56d987b2-7537-4113-92d0-6f68784e5cd9")
+	)
+	(fp_line
+		(start 1.75 1.35)
+		(end 1.75 -1.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "13386902-c46f-4922-a040-8d6fa17be33a")
+	)
+	(pad "1" smd rect
+		(at -1.341 0)
+		(size 1.53 2.72)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "5b80829a-a16f-4d8b-bee4-a64108a11729")
+	)
+	(pad "2" smd rect
+		(at 1.341 0)
+		(size 1.53 2.72)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "eb43cd4c-1164-4193-879a-1cc58835eb7b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/bowelProbe_3D/Cap22uF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

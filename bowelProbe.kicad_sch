@@ -792,6 +792,254 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "BowelProbe:AP63205WU-7"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 20.32 10.16 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "AP63205WU-7"
+				(at 20.32 7.62 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "BowelProbe:AP63205WU-7"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "-40℃~+85℃@(TA) 1 1.1MHz 22uA 2A 3.8V~32V 5V Buck Built-in Fixed Overcurrent Protection、Light load efficient mode、Cycle-by-cycle current limiting、Hiccup current limiting、EMI optimization (spread spectrum) Step-down type Yes TSOT-23-6 DC-DC Converters ROHS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Diodes Incorporated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC PN" "C2071056"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "AP63205WU-7"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOIC_05WU-7_DIO SOIC_05WU-7_DIO-M SOIC_05WU-7_DIO-L"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "AP63205WU-7_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -10.16) (xy 33.02 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -10.16) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 7.62)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "BST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 40.64 -5.08 180)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "BowelProbe:ATmega328P"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2064,7 +2312,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "BowelProbe:Cap4.7uF"
+		(symbol "BowelProbe:Cap0.1uF_5V"
 			(pin_names
 				(offset 1.016)
 			)
@@ -2080,7 +2328,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "Cap4.7uF"
+			(property "Value" "Cap0.1uF_5V"
 				(at 0 -5.0885 0)
 				(effects
 					(font
@@ -2089,8 +2337,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "BowelProbe:Cap4.7uF"
-				(at 0 0 0)
+			(property "Footprint" "BowelProbe:Cap0.1uF_5V"
+				(at -1.27 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2099,26 +2347,8 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71C475KE51-01.pdf"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "DigiKey_Part_Number" "490-14466-1-ND"
-				(at 0 0 0)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRM188R71H104KA93D_Murata.pdf"
+				(at -1.27 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2127,8 +2357,8 @@
 					(hide yes)
 				)
 			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/GRM21BR71C475KE51L/Murata/view-part/?ref=snap"
-				(at 0 0 0)
+			(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 0.10uF Tol. 10%. Rated Voltage: 50Vdc"
+				(at -1.27 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2137,8 +2367,8 @@
 					(hide yes)
 				)
 			)
-			(property "Description_1" "4.7 µF ±10% 16V Ceramic Capacitor X7R 0805 (2012 Metric)"
-				(at 0 0 0)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRM188R71H104KA93D_Murata.pdf"
+				(at -1.27 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2147,8 +2377,8 @@
 					(hide yes)
 				)
 			)
-			(property "MF" "Murata Electronics"
-				(at 0 0 0)
+			(property "MANUFACTURER" "Murata"
+				(at -1.27 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2157,8 +2387,8 @@
 					(hide yes)
 				)
 			)
-			(property "Package" "2012 Murata"
-				(at 0 0 0)
+			(property "MPN" "GRM188R71H104KA93D"
+				(at -1.27 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2167,8 +2397,8 @@
 					(hide yes)
 				)
 			)
-			(property "Check_prices" "https://www.snapeda.com/parts/GRM21BR71C475KE51L/Murata/view-part/?ref=eda"
-				(at 0 0 0)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/GRM188R71H104KA93D/Murata/view-part/"
+				(at -1.27 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2177,20 +2407,19 @@
 					(hide yes)
 				)
 			)
-			(property "MP" "GRM21BR71C475KE51L"
+			(property "LCSC PN" "C77055"
 				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 					(hide yes)
 				)
 			)
-			(symbol "Cap4.7uF_0_0"
+			(symbol "Cap0.1uF_5V_0_0"
 				(rectangle
 					(start 0 1.905)
-					(end 0.635 -1.9069)
+					(end 0.0254 -1.9069)
 					(stroke
 						(width 0.1)
 						(type default)
@@ -2200,8 +2429,8 @@
 					)
 				)
 				(rectangle
-					(start 1.9069 -1.9069)
-					(end 2.54 1.905)
+					(start 1.2446 1.905)
+					(end 1.27 -1.9069)
 					(stroke
 						(width 0.1)
 						(type default)
@@ -2229,7 +2458,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at 3.81 0 180)
 					(length 2.54)
 					(name "~"
 						(effects
@@ -2242,6 +2471,678 @@
 						(effects
 							(font
 								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BowelProbe:Cap1uF_50V"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 3.81 3.81 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "Cap1uF_50V"
+				(at 3.81 -3.81 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "BowelProbe:Cap1uF_50V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/datasheet/3/76/1/GRM21BR61C106KE15_01A.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Murata Electronics"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC PN" "C77083"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "CAPC17595_87N_KEM CAPC17595_87N_KEM-M CAPC17595_87N_KEM-L"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Cap1uF_50V_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 3.4798 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.4798 -1.905) (xy 3.4798 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.1148 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.1148 -1.905) (xy 4.1148 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "Cap1uF_50V_1_2"
+				(polyline
+					(pts
+						(xy -1.905 -3.4798) (xy 1.905 -3.4798)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -4.1148) (xy 1.905 -4.1148)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -3.4798)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.1148) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BowelProbe:Cap22uF"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 3.8109 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "Cap22uF"
+				(at 0 -5.0885 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "BowelProbe:Cap22uF"
+				(at -1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRM32ER71E226KE15L_Murata_Electronics.pdf"
+				(at -1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Description" "SMD capacitor X7R(EIA) with capacitance 22uF Tol.10%. Rated voltage 25Vdc 125C"
+				(at -1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRM32ER71E226KE15L_Murata_Electronics.pdf"
+				(at -1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "Murata Electronics"
+				(at -1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MPN" "GRM32ER71E226KE15L"
+				(at -1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/GRM32ER71E226KE15L/Murata+Electronics+North+America/view-part/"
+				(at -1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "LCSC PN" "C21397"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Cap22uF_0_0"
+				(rectangle
+					(start 0 1.905)
+					(end 0.0254 -1.9069)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.2446 1.905)
+					(end 1.27 -1.9069)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BowelProbe:Cap4.7uF_50V"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 3.81 3.81 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "Cap4.7uF_50V"
+				(at 3.81 -3.81 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "BowelProbe:Cap4.7uF_50V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Murata Electronics"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC PN" "C77096"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "CAPC17595_87N_KEM CAPC17595_87N_KEM-M CAPC17595_87N_KEM-L"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Cap4.7uF_50V_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 3.4798 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.4798 -1.905) (xy 3.4798 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.1148 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.1148 -1.905) (xy 4.1148 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "Cap4.7uF_50V_1_2"
+				(polyline
+					(pts
+						(xy -1.905 -3.4798) (xy 1.905 -3.4798)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -4.1148) (xy 1.905 -4.1148)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -3.4798)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.1148) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -3060,6 +3961,286 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BowelProbe:Inductor4.7u_5V"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at -5.08 3.302 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "Inductor4.7u_5V"
+				(at -5.08 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "BowelProbe:Inductor4.7u_5V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/SRN4012BTA-4R7M_Bourns.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Description" "Inductor Power Semi-Shielded Wirewound 4.7uH 20% 100KHz 10Q-Factor Ferrite 2.5A 0.134Ohm DCR 1515 T/R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SRN4012BTA-4R7M_Bourns.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "Bourns"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "1.2mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MPN" "SRN4012BTA-4R7M"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "PARTREV" "06/23"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/SRN4012BTA-4R7M/Bourns/view-part/"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "UNIT" "mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "LCSC PN" "C19947622"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Inductor4.7u_5V_0_0"
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.905) (xy 5.08 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 0) (xy -7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -5.08 0)
+					(mid -3.81 1.2645)
+					(end -2.54 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.54 0)
+					(mid -1.27 1.2645)
+					(end 0 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 1.27 1.2645)
+					(end 2.54 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 2.54 0)
+					(mid 3.81 1.2645)
+					(end 5.08 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -12.7 0 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -5699,208 +6880,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "BowelProbe:TLV76050DBZR"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "VR"
-				(at -12.7 6.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "TLV76050DBZR"
-				(at -12.7 -9.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "BowelProbe:TLV76050DBZR"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv760.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1782127258879&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Ftlv760"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MF" "Texas Instruments"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Description_1" "100-mA, 30-V, low-dropout voltage regulator"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Package" "SOT-23-3 Texas Instruments"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Price" "None"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/TLV76050DBZR/Texas+Instruments/view-part/?ref=snap"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "MP" "TLV76050DBZR"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Check_prices" "https://www.snapeda.com/parts/TLV76050DBZR/Texas+Instruments/view-part/?ref=eda"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(symbol "TLV76050DBZR_0_0"
-				(rectangle
-					(start -12.7 -5.08)
-					(end 12.7 5.08)
-					(stroke
-						(width 0.41)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -17.78 2.54 0)
-					(length 5.08)
-					(name "IN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 2.54 180)
-					(length 5.08)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -2.54 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "BowelProbe:TPS2116DRLR"
 			(pin_names
 				(offset 1.016)
@@ -6165,6 +7144,225 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BowelProbe:TPS22919DCKR"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -12.7 11.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "TPS22919DCKR"
+				(at -12.7 -14.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "BowelProbe:TPS22919DCKR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/gpn/tps22919"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Description" "5.5-V, 1.5-A, 90-mΩ load switch with adj. output discharge"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/tps22919"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "Texas Instruments"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MPN" "TPS22919DCKR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Package" "SOT-SC70-6 Texas Instruments"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS22919DCKR/Texas+Instruments/view-part/"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "LCSC PN" "C2149796"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TPS22919DCKR_0_0"
+				(rectangle
+					(start -12.7 -10.16)
+					(end 12.7 10.16)
+					(stroke
+						(width 0.41)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "IN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "ON"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "QOD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -7442,6 +8640,18 @@
 		)
 	)
 	(rectangle
+		(start 25.4 259.08)
+		(end 134.62 298.45)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 06651500-068b-41f7-8baf-a4088effb825)
+	)
+	(rectangle
 		(start 340.36 20.32)
 		(end 505.46 58.42)
 		(stroke
@@ -7786,7 +8996,7 @@
 	)
 	(text "TN"
 		(exclude_from_sim no)
-		(at 217.932 334.518 0)
+		(at 223.012 346.964 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7952,7 +9162,7 @@
 	)
 	(text "TN"
 		(exclude_from_sim no)
-		(at 149.86 326.644 0)
+		(at 149.86 321.564 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7979,6 +9189,16 @@
 			)
 		)
 		(uuid "d0553c61-7ba9-4c73-ac5f-9374a51633f6")
+	)
+	(text "Load Switch"
+		(exclude_from_sim no)
+		(at 49.784 257.556 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "d3f310a3-2231-4fdf-ad3b-72985f5d73f7")
 	)
 	(text "Feeds into side 2 of U11"
 		(exclude_from_sim no)
@@ -8045,10 +9265,22 @@
 		(uuid "08154683-f27e-4d23-9870-f5318ddc5493")
 	)
 	(junction
+		(at 226.06 340.36)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "090273e5-32c4-46df-887e-504f5747c4b5")
+	)
+	(junction
 		(at 326.39 210.82)
 		(diameter 0)
 		(color 255 0 0 1)
 		(uuid "0d5c4561-d41f-4a3b-93f1-da2694eca8ba")
+	)
+	(junction
+		(at 204.47 378.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0db675f8-e9e2-4b62-93c5-c5fdb1c45385")
 	)
 	(junction
 		(at 393.7 162.56)
@@ -8075,6 +9307,12 @@
 		(uuid "12a7d609-4190-4e46-aa69-0d111d138a2e")
 	)
 	(junction
+		(at 39.37 271.78)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "15f6c07d-54c4-44b9-8b25-c23ccdbabc2b")
+	)
+	(junction
 		(at 495.3 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8087,7 +9325,7 @@
 		(uuid "184c0840-9b11-4c99-9eac-ea2e080103cd")
 	)
 	(junction
-		(at 143.51 328.93)
+		(at 143.51 323.85)
 		(diameter 0)
 		(color 72 0 0 1)
 		(uuid "19d34052-8a22-4d26-8b67-fe9149818d16")
@@ -8111,22 +9349,10 @@
 		(uuid "20af1ee2-7851-45a7-bdf6-23b12271638a")
 	)
 	(junction
-		(at 162.56 340.36)
+		(at 231.14 340.36)
 		(diameter 0)
-		(color 72 0 0 1)
-		(uuid "2567cca1-2733-4d43-bbb3-f31db492bdae")
-	)
-	(junction
-		(at 204.47 378.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "274210b6-0ee3-4f73-8680-ef1304f0b189")
-	)
-	(junction
-		(at 203.2 345.44)
-		(diameter 0)
-		(color 0 0 0 1)
-		(uuid "27fe16dd-dedc-4a0c-8434-ad4ac5f81bda")
+		(color 255 0 0 1)
+		(uuid "20d51dfb-05ad-4a59-915d-91df76d19dfd")
 	)
 	(junction
 		(at 143.51 309.88)
@@ -8141,9 +9367,15 @@
 		(uuid "31ae7491-5037-4b98-a3ea-be103e400743")
 	)
 	(junction
+		(at 154.94 342.9)
+		(diameter 0)
+		(color 72 0 0 1)
+		(uuid "325dcba7-d5f4-46f0-99cb-b935d88ee8fc")
+	)
+	(junction
 		(at 143.51 369.57)
 		(diameter 0)
-		(color 194 0 0 1)
+		(color 72 0 0 1)
 		(uuid "33ca7f8f-eff1-4438-a243-3946868143bf")
 	)
 	(junction
@@ -8177,10 +9409,10 @@
 		(uuid "47d7e3e9-152d-4ac9-acab-e82d81e474a0")
 	)
 	(junction
-		(at 208.28 340.36)
+		(at 237.49 340.36)
 		(diameter 0)
 		(color 255 0 0 1)
-		(uuid "49323dcb-904d-45e3-926c-9c8320ea7904")
+		(uuid "4a617cb2-f162-4f19-b507-e8634c6357da")
 	)
 	(junction
 		(at 220.98 377.19)
@@ -8199,6 +9431,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "510b16e7-e754-408c-af61-f1c9c45890ff")
+	)
+	(junction
+		(at 149.86 342.9)
+		(diameter 0)
+		(color 72 0 0 1)
+		(uuid "51185b8b-0f63-46a2-8da2-576e3fad00c5")
 	)
 	(junction
 		(at 331.47 210.82)
@@ -8237,12 +9475,6 @@
 		(uuid "5890c654-d6b2-4f94-8b4c-fc8a714f2750")
 	)
 	(junction
-		(at 203.2 340.36)
-		(diameter 0)
-		(color 255 0 0 1)
-		(uuid "58f57776-27ab-43d5-b3d9-8db32c3c8086")
-	)
-	(junction
 		(at 64.77 373.38)
 		(diameter 0)
 		(color 255 0 0 1)
@@ -8265,6 +9497,12 @@
 		(diameter 0)
 		(color 194 0 0 1)
 		(uuid "60c74766-0650-4c2f-b67f-e29a148a3165")
+	)
+	(junction
+		(at 109.22 274.32)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "612a3b94-026f-47de-820f-5798f8405398")
 	)
 	(junction
 		(at 565.15 207.01)
@@ -8297,9 +9535,15 @@
 		(uuid "6d9f229a-964e-4c41-953b-e089340a8bdc")
 	)
 	(junction
+		(at 143.51 364.49)
+		(diameter 0)
+		(color 72 0 0 1)
+		(uuid "6e1a4c4e-155b-4020-9d1e-59d6f9b08bbd")
+	)
+	(junction
 		(at 152.4 369.57)
 		(diameter 0)
-		(color 194 0 0 1)
+		(color 72 0 0 1)
 		(uuid "703c80cb-2ff2-4cea-a750-58f4e7395058")
 	)
 	(junction
@@ -8307,12 +9551,6 @@
 		(diameter 0)
 		(color 0 0 0 1)
 		(uuid "709f48f1-c674-4d74-bf68-9aff845d2a54")
-	)
-	(junction
-		(at 214.63 340.36)
-		(diameter 0)
-		(color 255 0 0 1)
-		(uuid "70e2dbc3-0636-45cb-b112-b5dbca692d7d")
 	)
 	(junction
 		(at 416.56 162.56)
@@ -8333,6 +9571,12 @@
 		(uuid "768468b5-82ab-4730-b7d0-ae182b6c216d")
 	)
 	(junction
+		(at 198.12 340.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77742815-12d2-4def-8486-2ea91cd64bec")
+	)
+	(junction
 		(at 356.87 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8343,6 +9587,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b7d825e-f159-4db9-9ed9-abcafce99aaf")
+	)
+	(junction
+		(at 227.33 340.36)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "7bdbc7a0-adc5-4dee-878a-be9dc9cd7db9")
 	)
 	(junction
 		(at 214.63 377.19)
@@ -8453,12 +9703,6 @@
 		(uuid "b2feb24c-ab76-4981-b613-5ffd8d4006ba")
 	)
 	(junction
-		(at 156.21 340.36)
-		(diameter 0)
-		(color 72 0 0 1)
-		(uuid "b5c7bcaf-d6e9-46b8-b123-099f12a30479")
-	)
-	(junction
 		(at 508 152.4)
 		(diameter 0)
 		(color 194 0 0 1)
@@ -8475,12 +9719,6 @@
 		(diameter 0)
 		(color 194 0 0 1)
 		(uuid "b9120f55-69d9-46db-ad5a-d1e7f7df36bb")
-	)
-	(junction
-		(at 162.56 345.44)
-		(diameter 0)
-		(color 0 0 0 1)
-		(uuid "baea5afa-8b59-4bab-a7ca-36af413a6c93")
 	)
 	(junction
 		(at 356.87 92.71)
@@ -8579,16 +9817,46 @@
 		(uuid "dc5ea90d-9f4e-40ad-9c92-db99c719daef")
 	)
 	(junction
+		(at 53.34 279.4)
+		(diameter 0)
+		(color 255 153 0 1)
+		(uuid "de102689-6333-4313-bd87-c32ee9f5d387")
+	)
+	(junction
+		(at 143.51 342.9)
+		(diameter 0)
+		(color 72 0 0 1)
+		(uuid "e2e6070f-6923-4b26-9bf6-3ce7ee0c0dc5")
+	)
+	(junction
 		(at 440.69 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e5a04bb7-3402-4f4b-8800-05b49d8d8141")
 	)
 	(junction
+		(at 146.05 342.9)
+		(diameter 0)
+		(color 72 0 0 1)
+		(uuid "e754c98c-b461-4267-8711-792ee15759d9")
+	)
+	(junction
 		(at 464.82 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e9f03ab1-95b6-4875-91e7-77791fd9d6f4")
+	)
+	(junction
+		(at 151.13 342.9)
+		(diameter 0)
+		(color 72 0 0 1)
+		(uuid "ece0689e-afdb-4e4e-8b03-0215f8913be8")
+	)
+	(junction
+		(at 99.06 274.32)
+		(diameter 0)
+		(color 255 0 0 1)
+		(uuid "efc0270b-e899-4b30-9f74-625f60b71c26")
 	)
 	(junction
 		(at 429.26 87.63)
@@ -8698,12 +9966,23 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 342.9) (xy 198.12 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "00f33188-65de-4060-a500-150361dc7b4e")
+	)
+	(wire
+		(pts
 			(xy 152.4 369.57) (xy 156.21 369.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
-			(color 194 0 0 1)
+			(color 72 0 0 1)
 		)
 		(uuid "018ee25c-7800-4cfd-bdd4-15fd68b094e4")
 	)
@@ -8734,7 +10013,7 @@
 		(stroke
 			(width 0)
 			(type default)
-			(color 194 0 0 1)
+			(color 72 0 0 1)
 		)
 		(uuid "02d6b1c9-14e8-45cf-acf8-9ec8b86ab717")
 	)
@@ -8748,6 +10027,17 @@
 			(color 132 132 132 1)
 		)
 		(uuid "031151d4-579e-4c63-8911-d52ff0e7fc20")
+	)
+	(wire
+		(pts
+			(xy 151.13 342.9) (xy 154.94 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "03e1a9d5-fcee-4270-97f6-fc41c13cbf53")
 	)
 	(wire
 		(pts
@@ -8769,6 +10059,17 @@
 			(type default)
 		)
 		(uuid "055df083-a245-42f7-9216-b91eebd67c5d")
+	)
+	(wire
+		(pts
+			(xy 39.37 281.94) (xy 39.37 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "059405bb-77d9-4ea2-bdeb-6800aaf545ab")
 	)
 	(wire
 		(pts
@@ -8825,17 +10126,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 340.36) (xy 203.2 340.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "08da683c-55d1-4d68-8cf6-0a4db1084f30")
-	)
-	(wire
-		(pts
 			(xy 214.63 309.88) (xy 240.03 309.88)
 		)
 		(stroke
@@ -8875,6 +10165,17 @@
 			(type default)
 		)
 		(uuid "0a795c94-0137-4113-b8a7-a3afebe6bbc5")
+	)
+	(wire
+		(pts
+			(xy 203.2 372.11) (xy 201.93 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 194 0 1)
+		)
+		(uuid "0a7b4705-2fef-4759-82db-9fdc51cf3ce4")
 	)
 	(wire
 		(pts
@@ -8994,7 +10295,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 59.69) (xy 44.45 59.69)
+			(xy 36.83 59.69) (xy 44.45 59.69)
 		)
 		(stroke
 			(width 0)
@@ -9091,7 +10392,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 340.36) (xy 240.03 340.36)
+			(xy 227.33 340.36) (xy 231.14 340.36)
 		)
 		(stroke
 			(width 0)
@@ -9151,6 +10452,17 @@
 			(type default)
 		)
 		(uuid "1807b277-ed2e-4549-affb-f4594d6ec3b8")
+	)
+	(wire
+		(pts
+			(xy 237.49 340.36) (xy 237.49 341.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "1881c260-ecc9-4198-bbd5-776f57aa29cf")
 	)
 	(wire
 		(pts
@@ -9437,6 +10749,17 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 271.78) (xy 58.42 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "225625af-b849-41d6-b9c8-c218aca9527f")
+	)
+	(wire
+		(pts
 			(xy 467.36 214.63) (xy 471.17 214.63)
 		)
 		(stroke
@@ -9568,7 +10891,7 @@
 		(stroke
 			(width 0)
 			(type default)
-			(color 194 0 0 1)
+			(color 72 0 0 1)
 		)
 		(uuid "297b3e35-9741-4a34-9b95-ea2bbb86797d")
 	)
@@ -9585,6 +10908,17 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 342.9) (xy 198.12 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "29e7124d-159a-47af-b869-06c87168f531")
+	)
+	(wire
+		(pts
 			(xy 203.2 316.23) (xy 208.28 316.23)
 		)
 		(stroke
@@ -9596,7 +10930,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 309.88) (xy 143.51 328.93)
+			(xy 143.51 309.88) (xy 143.51 323.85)
 		)
 		(stroke
 			(width 0)
@@ -9627,6 +10961,17 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 274.32) (xy 99.06 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "2bc62579-b524-425c-ae36-b71907b1cc95")
+	)
+	(wire
+		(pts
 			(xy 416.56 175.26) (xy 416.56 177.8)
 		)
 		(stroke
@@ -9635,6 +10980,17 @@
 			(color 0 0 0 1)
 		)
 		(uuid "2c500f81-17ca-4dfb-8bbe-ed9ec9c7ed80")
+	)
+	(wire
+		(pts
+			(xy 40.64 274.32) (xy 45.72 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "2e284318-23a9-4435-8591-e6114825cfd9")
 	)
 	(wire
 		(pts
@@ -9724,6 +11080,17 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 326.39) (xy 154.94 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "319b83fe-41b4-4e1b-9473-4d118e6380d6")
+	)
+	(wire
+		(pts
 			(xy 565.15 207.01) (xy 565.15 205.74)
 		)
 		(stroke
@@ -9745,14 +11112,14 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 340.36) (xy 214.63 340.36)
+			(xy 27.94 271.78) (xy 39.37 271.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 			(color 255 0 0 1)
 		)
-		(uuid "31fd5c05-9de5-482d-9d48-7988e07725ab")
+		(uuid "324d8e56-5d54-40e8-8abf-411193de227d")
 	)
 	(wire
 		(pts
@@ -9872,7 +11239,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 69.85) (xy 132.08 69.85)
+			(xy 128.27 69.85) (xy 135.89 69.85)
 		)
 		(stroke
 			(width 0)
@@ -9901,6 +11268,17 @@
 			(color 0 0 0 1)
 		)
 		(uuid "37615e02-4031-4d38-9f04-0d44901c9267")
+	)
+	(wire
+		(pts
+			(xy 45.72 279.4) (xy 45.72 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "37c2ace0-f35a-44bf-abe3-32f4e015eb17")
 	)
 	(wire
 		(pts
@@ -9935,7 +11313,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 328.93) (xy 143.51 340.36)
+			(xy 143.51 323.85) (xy 143.51 342.9)
 		)
 		(stroke
 			(width 0)
@@ -9966,7 +11344,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 328.93) (xy 143.51 328.93)
+			(xy 144.78 323.85) (xy 143.51 323.85)
 		)
 		(stroke
 			(width 0)
@@ -10029,6 +11407,17 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 340.36) (xy 240.03 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "3fad4037-77c8-4b19-8c76-5bd16443d3d8")
+	)
+	(wire
+		(pts
 			(xy 400.05 93.98) (xy 387.35 93.98)
 		)
 		(stroke
@@ -10044,7 +11433,7 @@
 		(stroke
 			(width 0)
 			(type default)
-			(color 194 0 0 1)
+			(color 72 0 0 1)
 		)
 		(uuid "400d6147-b3e8-4c82-83b7-b935027930ff")
 	)
@@ -10067,6 +11456,17 @@
 			(type default)
 		)
 		(uuid "42acdd40-12fd-49bd-b697-032e9ed56e8c")
+	)
+	(wire
+		(pts
+			(xy 53.34 279.4) (xy 58.42 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 153 0 1)
+		)
+		(uuid "43bf8654-7a0f-4406-919f-4e213387a1ca")
 	)
 	(wire
 		(pts
@@ -10114,14 +11514,14 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 345.44) (xy 203.2 347.98)
+			(xy 143.51 342.9) (xy 143.51 364.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
-			(color 0 0 0 1)
+			(color 72 0 0 1)
 		)
-		(uuid "4547a191-280e-4d13-b07f-b5456f7587b6")
+		(uuid "45a11bde-7d38-4d63-aae2-c686c95c1f94")
 	)
 	(wire
 		(pts
@@ -10132,6 +11532,17 @@
 			(type default)
 		)
 		(uuid "46cc0407-8504-40a8-a60b-9a73ae57b858")
+	)
+	(wire
+		(pts
+			(xy 231.14 340.36) (xy 237.49 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "46cd385a-461b-470d-9442-7ab24b01f853")
 	)
 	(wire
 		(pts
@@ -10222,17 +11633,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 345.44) (xy 162.56 347.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "4b7a841b-ae54-41b5-a087-435a9539e7c7")
-	)
-	(wire
-		(pts
 			(xy 44.45 322.58) (xy 44.45 314.96)
 		)
 		(stroke
@@ -10254,6 +11654,17 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 271.78) (xy 39.37 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "4c7a7332-7500-4d80-8c79-a5ba86684a5d")
+	)
+	(wire
+		(pts
 			(xy 471.17 160.02) (xy 473.71 160.02)
 		)
 		(stroke
@@ -10261,17 +11672,6 @@
 			(type default)
 		)
 		(uuid "4e15327e-e4b0-479e-a553-67f9f82fd06e")
-	)
-	(wire
-		(pts
-			(xy 156.21 340.36) (xy 162.56 340.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 72 0 0 1)
-		)
-		(uuid "4f851861-8917-443a-bbd4-d79cef85f153")
 	)
 	(wire
 		(pts
@@ -10304,6 +11704,17 @@
 			(type default)
 		)
 		(uuid "4ffa2459-a4f4-4683-8b40-20613198acf4")
+	)
+	(wire
+		(pts
+			(xy 231.14 340.36) (xy 231.14 341.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "5099e9cd-c768-46de-8804-9b6db5577948")
 	)
 	(wire
 		(pts
@@ -10345,7 +11756,7 @@
 		(stroke
 			(width 0)
 			(type default)
-			(color 194 0 0 1)
+			(color 72 0 0 1)
 		)
 		(uuid "528e8c8e-37eb-4d20-9b27-6f293bce1599")
 	)
@@ -10372,17 +11783,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 340.36) (xy 156.21 340.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 72 0 0 1)
-		)
-		(uuid "534149b2-3933-4e51-b797-e5210cc8daf5")
-	)
-	(wire
-		(pts
 			(xy 157.48 314.96) (xy 162.56 314.96)
 		)
 		(stroke
@@ -10399,7 +11799,7 @@
 		(stroke
 			(width 0)
 			(type default)
-			(color 194 0 0 1)
+			(color 72 0 0 1)
 		)
 		(uuid "560ece82-13e1-483f-b3ec-3310cf095d71")
 	)
@@ -10490,6 +11890,17 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 274.32) (xy 109.22 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "5bf86155-71c7-4786-8878-ee239233b812")
+	)
+	(wire
+		(pts
 			(xy 349.25 152.4) (xy 360.68 152.4)
 		)
 		(stroke
@@ -10551,6 +11962,17 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 340.36) (xy 154.94 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "611d384c-7093-43a4-a6e5-7c7bbc3ae01c")
+	)
+	(wire
+		(pts
 			(xy 416.56 162.56) (xy 429.26 162.56)
 		)
 		(stroke
@@ -10568,6 +11990,17 @@
 			(type default)
 		)
 		(uuid "6265c8e9-4b34-4b4e-87ec-d03c1645da98")
+	)
+	(wire
+		(pts
+			(xy 154.94 351.79) (xy 154.94 356.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "632e2614-cfbf-4403-b24c-c87b7fd47785")
 	)
 	(wire
 		(pts
@@ -10667,17 +12100,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 345.44) (xy 203.2 345.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "685dc29c-cfa9-4611-ab9d-dbe3420b7890")
-	)
-	(wire
-		(pts
 			(xy 233.68 377.19) (xy 240.03 377.19)
 		)
 		(stroke
@@ -10764,6 +12186,17 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 351.79) (xy 146.05 356.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "6c88eca3-0e92-4444-8be7-c0db6cf5c5da")
+	)
+	(wire
+		(pts
 			(xy 447.04 209.55) (xy 449.58 209.55)
 		)
 		(stroke
@@ -10785,7 +12218,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 64.77) (xy 34.29 64.77)
+			(xy 25.4 64.77) (xy 34.29 64.77)
 		)
 		(stroke
 			(width 0)
@@ -10814,17 +12247,6 @@
 			(type default)
 		)
 		(uuid "700f8e96-3b8a-4f0e-8313-586b0615848d")
-	)
-	(wire
-		(pts
-			(xy 203.2 340.36) (xy 208.28 340.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 0 0 1)
-		)
-		(uuid "704db7d6-678c-4d3b-a9dd-dda993512c85")
 	)
 	(wire
 		(pts
@@ -10864,9 +12286,20 @@
 		(stroke
 			(width 0)
 			(type default)
-			(color 194 0 0 1)
+			(color 72 0 0 1)
 		)
 		(uuid "70d0e7a9-3dff-4812-bbb7-5d8aba85a243")
+	)
+	(wire
+		(pts
+			(xy 146.05 342.9) (xy 149.86 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "7109cbf6-9d2a-474e-ae2b-29217af85832")
 	)
 	(wire
 		(pts
@@ -10878,6 +12311,17 @@
 			(color 255 0 255 1)
 		)
 		(uuid "72e89df8-b32d-4497-8e8e-4bbcfa583431")
+	)
+	(wire
+		(pts
+			(xy 53.34 287.02) (xy 53.34 289.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "73310428-3cce-4c86-a165-ac595171f7e3")
 	)
 	(wire
 		(pts
@@ -10921,6 +12365,17 @@
 			(color 255 0 0 1)
 		)
 		(uuid "7762084a-6b5c-4015-9e0c-fca4bd191412")
+	)
+	(wire
+		(pts
+			(xy 143.51 397.51) (xy 214.63 397.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "77772c2d-eae1-43f5-8302-202bf52f5403")
 	)
 	(wire
 		(pts
@@ -10978,6 +12433,17 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 342.9) (xy 151.13 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "7b92f46f-aaed-4d5e-83b7-68a746cd569a")
+	)
+	(wire
+		(pts
 			(xy 76.2 27.94) (xy 78.74 27.94)
 		)
 		(stroke
@@ -11000,7 +12466,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 40.64) (xy 50.8 40.64)
+			(xy 41.91 40.64) (xy 50.8 40.64)
 		)
 		(stroke
 			(width 0)
@@ -11055,7 +12521,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 372.11) (xy 201.93 372.11)
+			(xy 204.47 369.57) (xy 203.2 369.57)
 		)
 		(stroke
 			(width 0)
@@ -11120,6 +12586,17 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 342.9) (xy 154.94 344.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "82cfdad5-6a40-49cb-8fca-04e44195d03e")
+	)
+	(wire
+		(pts
 			(xy 422.91 87.63) (xy 425.45 87.63)
 		)
 		(stroke
@@ -11179,6 +12656,17 @@
 			(type default)
 		)
 		(uuid "86370c1b-7486-4287-a60d-ebd568615c13")
+	)
+	(wire
+		(pts
+			(xy 149.86 342.9) (xy 149.86 349.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "87629884-fa9a-42f8-a950-2f9d5afe749f")
 	)
 	(wire
 		(pts
@@ -11332,6 +12820,17 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 326.39) (xy 154.94 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "8ecea5a7-d8a4-478b-b531-461b307ed710")
+	)
+	(wire
+		(pts
 			(xy 347.98 41.91) (xy 349.25 41.91)
 		)
 		(stroke
@@ -11397,6 +12896,39 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 274.32) (xy 109.22 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "91bccad0-d218-41e3-9773-bd17de9c77a8")
+	)
+	(wire
+		(pts
+			(xy 109.22 274.32) (xy 114.3 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "91d0a022-07b3-4cdf-b8f3-15971b0b73b5")
+	)
+	(wire
+		(pts
+			(xy 149.86 356.87) (xy 149.86 359.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "91df2d41-24da-4e2e-a89e-e71a16da0ef6")
+	)
+	(wire
+		(pts
 			(xy 191.77 289.56) (xy 195.58 289.56)
 		)
 		(stroke
@@ -11440,6 +12972,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 340.36) (xy 199.39 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9534242f-26e1-4815-ab84-2c0ba2634a97")
+	)
+	(wire
+		(pts
 			(xy 57.15 325.12) (xy 58.42 325.12)
 		)
 		(stroke
@@ -11458,6 +13000,17 @@
 			(type default)
 		)
 		(uuid "9740e8f7-e333-4976-b5cb-d0e22b3e2c6c")
+	)
+	(wire
+		(pts
+			(xy 109.22 283.21) (xy 109.22 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "976e7fe3-dbeb-4ca1-ba94-c9506b6c0b81")
 	)
 	(wire
 		(pts
@@ -11682,17 +13235,6 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 397.51) (xy 143.51 397.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 194 0 0 1)
-		)
-		(uuid "a1814723-2ab3-4d7f-8c8d-1e49bb40aed8")
-	)
-	(wire
-		(pts
 			(xy 156.21 372.11) (xy 156.21 374.65)
 		)
 		(stroke
@@ -11861,6 +13403,17 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 340.36) (xy 227.33 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "a7b66a38-2062-4dad-9034-87dba15eec03")
+	)
+	(wire
+		(pts
 			(xy 123.19 73.66) (xy 128.27 73.66)
 		)
 		(stroke
@@ -11869,6 +13422,28 @@
 			(color 255 0 0 1)
 		)
 		(uuid "a80f2e07-93c3-47ff-acc6-2fa22ef0dfe7")
+	)
+	(wire
+		(pts
+			(xy 149.86 342.9) (xy 151.13 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "a8501df5-1c8c-4491-8950-93c48ab1cdc7")
+	)
+	(wire
+		(pts
+			(xy 93.98 271.78) (xy 99.06 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "a8acdeb3-178e-4aff-bc06-e54a4b4c611d")
 	)
 	(wire
 		(pts
@@ -11894,7 +13469,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 27.94) (xy 73.66 27.94)
+			(xy 64.77 27.94) (xy 73.66 27.94)
 		)
 		(stroke
 			(width 0)
@@ -11938,6 +13513,28 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 340.36) (xy 226.06 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "abdabf0a-bcd0-477c-9d56-618e72a28fe1")
+	)
+	(wire
+		(pts
+			(xy 231.14 347.98) (xy 231.14 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "ac96c66b-f045-4c91-81b7-77156bbb3706")
+	)
+	(wire
+		(pts
 			(xy 195.58 295.91) (xy 195.58 293.37)
 		)
 		(stroke
@@ -11960,7 +13557,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 372.11) (xy 204.47 373.38)
+			(xy 204.47 369.57) (xy 204.47 370.84)
 		)
 		(stroke
 			(width 0)
@@ -12111,7 +13708,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 339.09) (xy 214.63 340.36)
+			(xy 227.33 341.63) (xy 227.33 340.36)
 		)
 		(stroke
 			(width 0)
@@ -12252,6 +13849,17 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 342.9) (xy 146.05 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "b991b3fe-6310-451c-8b2a-4b2f01a6886b")
+	)
+	(wire
+		(pts
 			(xy 86.36 148.59) (xy 83.82 148.59)
 		)
 		(stroke
@@ -12273,6 +13881,17 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 342.9) (xy 146.05 344.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 72 0 0 1)
+		)
+		(uuid "bbf6b202-2584-4e37-842d-a8b61cce98fb")
+	)
+	(wire
+		(pts
 			(xy 359.41 144.78) (xy 364.49 144.78)
 		)
 		(stroke
@@ -12291,6 +13910,17 @@
 			(type default)
 		)
 		(uuid "bc07c6d5-c4ff-41dc-8bca-cb665342328e")
+	)
+	(wire
+		(pts
+			(xy 99.06 287.02) (xy 99.06 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "bc749647-2613-4ef1-8d1a-99a3df224197")
 	)
 	(wire
 		(pts
@@ -12390,6 +14020,17 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 347.98) (xy 237.49 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "c3d60331-a75e-450f-a2a5-e85c959d7608")
+	)
+	(wire
+		(pts
 			(xy 274.32 213.36) (xy 274.32 215.9)
 		)
 		(stroke
@@ -12398,6 +14039,17 @@
 			(color 0 0 0 1)
 		)
 		(uuid "c41f8954-567f-4cda-b63d-36c7b45568b9")
+	)
+	(wire
+		(pts
+			(xy 93.98 287.02) (xy 99.06 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 0 0 1)
+		)
+		(uuid "c43446e0-fb6c-45fa-b432-ec0cde8e01f1")
 	)
 	(wire
 		(pts
@@ -12460,6 +14112,27 @@
 			(color 0 0 0 1)
 		)
 		(uuid "c7333edd-bd93-4d27-9542-67bbfd75cd89")
+	)
+	(wire
+		(pts
+			(xy 224.79 340.36) (xy 226.06 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "c78ad6a3-309f-4115-9075-0fba80b43e83")
+	)
+	(wire
+		(pts
+			(xy 195.58 334.01) (xy 198.12 334.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7c46a29-9141-4db3-af05-0860f5f48765")
 	)
 	(wire
 		(pts
@@ -12613,6 +14286,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 337.82) (xy 195.58 334.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccc05e1e-6600-4dbf-a130-c35f878538ae")
+	)
+	(wire
+		(pts
 			(xy 491.49 24.13) (xy 491.49 25.4)
 		)
 		(stroke
@@ -12751,14 +14434,13 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 345.44) (xy 208.28 345.44)
+			(xy 195.58 340.36) (xy 198.12 340.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
-			(color 0 0 0 1)
 		)
-		(uuid "d4b73aed-9321-4d6d-aa63-ac1a09494cb2")
+		(uuid "d3a90a0d-f58d-426b-a4d1-770664222c9c")
 	)
 	(wire
 		(pts
@@ -12922,7 +14604,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 36.83) (xy 55.88 36.83)
+			(xy 52.07 36.83) (xy 60.96 36.83)
 		)
 		(stroke
 			(width 0)
@@ -12930,17 +14612,6 @@
 			(color 255 0 0 1)
 		)
 		(uuid "dc532027-c79c-4198-bfbe-d089e50e4128")
-	)
-	(wire
-		(pts
-			(xy 162.56 340.36) (xy 165.1 340.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 72 0 0 1)
-		)
-		(uuid "dc9fd0a9-b1bb-439d-bc7c-cc9bff3c5a5c")
 	)
 	(wire
 		(pts
@@ -13189,17 +14860,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 345.44) (xy 162.56 345.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(uuid "e553186f-218a-4ff2-afad-a80c7263025a")
-	)
-	(wire
-		(pts
 			(xy 402.59 162.56) (xy 405.13 162.56)
 		)
 		(stroke
@@ -13229,6 +14889,17 @@
 			(color 255 0 0 1)
 		)
 		(uuid "e7bebb6a-4bc7-474b-a88f-ad821206f686")
+	)
+	(wire
+		(pts
+			(xy 93.98 274.32) (xy 99.06 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "e7ec2f4a-dd1d-4e01-93f8-a9878d330ae4")
 	)
 	(wire
 		(pts
@@ -13663,8 +15334,19 @@
 		)
 		(uuid "fe6badad-8dde-42d1-ae6c-d67227e48703")
 	)
-	(label "+5V"
-		(at 30.48 64.77 0)
+	(wire
+		(pts
+			(xy 203.2 369.57) (xy 203.2 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 194 0 1)
+		)
+		(uuid "fe92d60d-85e9-4fe7-b0e4-06e3c4108523")
+	)
+	(label "+5V_Mux"
+		(at 25.4 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13674,8 +15356,8 @@
 		)
 		(uuid "0084e3fd-c765-430a-95bd-fe1365e7a536")
 	)
-	(label "+5V"
-		(at 55.88 36.83 180)
+	(label "+5V_Mux"
+		(at 60.96 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13778,7 +15460,7 @@
 		)
 		(uuid "18006233-e695-49e0-a778-ca2a3374241d")
 	)
-	(label "+5V"
+	(label "+5V_Mux"
 		(at 19.05 140.97 90)
 		(effects
 			(font
@@ -13831,7 +15513,7 @@
 		(uuid "1a14fdb0-6538-476c-951d-568d9e59cd0d")
 	)
 	(label "VinReverse"
-		(at 143.51 334.01 0)
+		(at 143.51 328.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13850,7 +15532,7 @@
 		)
 		(uuid "1b7b969f-a62f-4ab0-b020-f655bdf8f653")
 	)
-	(label "+5V"
+	(label "+5V_Mux"
 		(at 106.68 314.96 180)
 		(effects
 			(font
@@ -13901,8 +15583,8 @@
 		)
 		(uuid "25665997-539c-4b8a-b95e-ffefbdf980e9")
 	)
-	(label "+5V"
-		(at 68.58 27.94 0)
+	(label "+5V_Mux"
+		(at 64.77 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13972,6 +15654,16 @@
 		)
 		(uuid "30fd2b0d-9e8e-4ebb-ac2c-8318b27d6c8c")
 	)
+	(label "VinReverse"
+		(at 40.64 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3355860e-bdf0-48ed-b4a5-f6c45a82b0a5")
+	)
 	(label "Vsingen"
 		(at 424.18 49.53 180)
 		(effects
@@ -14002,17 +15694,6 @@
 			(justify left bottom)
 		)
 		(uuid "39c4cce5-5acf-4cb8-9a01-7544c6415fa7")
-	)
-	(label "+12V"
-		(at 143.51 364.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 194 0 0 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "3b71b9b4-f42c-49a6-a84c-bc9294ba3bcb")
 	)
 	(label "MOSI"
 		(at 31.75 140.97 90)
@@ -14192,6 +15873,17 @@
 		)
 		(uuid "7c3781b7-d257-43c7-848a-10c995c4f950")
 	)
+	(label "+5V"
+		(at 114.3 274.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7cb631c2-5346-4905-b4e6-cbfcec14fae3")
+	)
 	(label "Vprobe"
 		(at 491.49 165.1 0)
 		(effects
@@ -14254,8 +15946,8 @@
 		)
 		(uuid "89f8b6e8-29e8-4449-871b-8a40deed8203")
 	)
-	(label "+5V"
-		(at 39.37 59.69 0)
+	(label "+5V_Mux"
+		(at 36.83 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14295,6 +15987,17 @@
 			(justify left bottom)
 		)
 		(uuid "8f70d525-5290-45ed-bead-f189d4a3ed25")
+	)
+	(label "+5V_Mux"
+		(at 27.94 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "90d4c94f-cd64-4250-9998-d15c577b5b74")
 	)
 	(label "+5V_Micro"
 		(at 135.89 125.73 180)
@@ -14429,8 +16132,8 @@
 		)
 		(uuid "b292612a-dc9e-4817-8050-a4e867b52361")
 	)
-	(label "+5V"
-		(at 46.99 40.64 0)
+	(label "+5V_Mux"
+		(at 41.91 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14540,8 +16243,8 @@
 		)
 		(uuid "c2f4623c-691a-4de6-8c38-c6ce6017e92e")
 	)
-	(label "+5V"
-		(at 132.08 69.85 180)
+	(label "+5V_Mux"
+		(at 135.89 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14761,6 +16464,23 @@
 	(rule_area
 		(polyline
 			(pts
+				(xy 247.65 402.59) (xy 247.65 254) (xy 135.89 254) (xy 135.89 254) (xy 24.13 254) (xy 24.13 402.59)
+			)
+			(stroke
+				(width 0)
+				(type solid)
+				(color 255 0 0 0.1)
+			)
+			(fill
+				(type color)
+				(color 255 0 0 0.1)
+			)
+			(uuid 13a5f055-2508-4b5d-80bf-1a05882e5108)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
 				(xy 13.97 13.97) (xy 13.97 166.37) (xy 57.15 166.37) (xy 57.15 158.75) (xy 93.98 158.75) (xy 93.98 147.32)
 				(xy 138.43 147.32) (xy 138.43 13.97)
 			)
@@ -14773,24 +16493,7 @@
 				(type color)
 				(color 0 0 255 0.1019607843)
 			)
-			(uuid cb6f63a8-11f8-411c-bc05-077e01df6911)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 247.65 402.59) (xy 247.65 254) (xy 135.89 254) (xy 135.89 299.72) (xy 24.13 299.72) (xy 24.13 402.59)
-			)
-			(stroke
-				(width 0)
-				(type solid)
-				(color 255 0 0 0.1)
-			)
-			(fill
-				(type color)
-				(color 255 0 0 0.1)
-			)
-			(uuid e70ee837-4216-45e4-93db-065acb5b13df)
+			(uuid 519ec055-dc90-4b5a-b984-63cabddf1bd9)
 		)
 	)
 	(rule_area
@@ -14807,7 +16510,7 @@
 				(type color)
 				(color 255 255 0 0.1)
 			)
-			(uuid fe6f6e4f-2412-40f1-a76f-3b56754293f7)
+			(uuid c47ddc23-12f1-4629-a9bc-4a6464de1be0)
 		)
 	)
 	(symbol
@@ -15296,6 +16999,145 @@
 		)
 	)
 	(symbol
+		(lib_id "BowelProbe:TPS22919DCKR")
+		(at 76.2 279.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0692f7b8-2854-4cb2-bd53-28b50667cfb8")
+		(property "Reference" "U14"
+			(at 76.2 264.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS22919DCKR"
+			(at 76.2 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BowelProbe:TPS22919DCKR"
+			(at 76.2 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/tps22919"
+			(at 76.2 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "5.5-V, 1.5-A, 90-mΩ load switch with adj. output discharge"
+			(at 76.2 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/tps22919"
+			(at 76.2 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 76.2 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TPS22919DCKR"
+			(at 76.2 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Package" "SOT-SC70-6 Texas Instruments"
+			(at 76.2 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS22919DCKR/Texas+Instruments/view-part/"
+			(at 76.2 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C2149796"
+			(at 76.2 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "183050b9-049d-442b-9495-f4a1e0e44558")
+		)
+		(pin "6"
+			(uuid "29058fae-a896-4e71-a536-c354c447790f")
+		)
+		(pin "3"
+			(uuid "00cec148-020a-4217-bfc3-d5846b2e33ea")
+		)
+		(pin "1"
+			(uuid "3c46f1d5-e693-4915-92e3-6921d5b5197e")
+		)
+		(pin "2"
+			(uuid "96b4fbf3-3de2-4e51-b7ea-4917fe15764b")
+		)
+		(instances
+			(project ""
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "U14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 171.45 265.43 0)
 		(mirror x)
@@ -15483,6 +17325,72 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 285.75 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "086feff0-c83c-4d76-bcaf-a919382af0ab")
+		(property "Reference" "#PWR0149"
+			(at 109.22 292.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 289.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 285.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 285.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 285.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bed8370b-171a-49f8-bcf4-903150a8874a")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -17187,6 +19095,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 53.34 289.56 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1de53909-ed5e-4738-8b33-e61b683c2cda")
+		(property "Reference" "#PWR0147"
+			(at 53.34 295.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.34 293.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 289.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 289.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 289.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e98331b-e719-4d69-a31e-a99f54212f50")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0147")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 491.49 27.94 0)
 		(unit 1)
@@ -17389,16 +19363,55 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 162.56 347.98 0)
+		(lib_id "BowelProbe:Cap4.7uF_50V")
+		(at 109.22 283.21 270)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "203df62d-c9c9-4d57-9348-3c09ae8a3431")
-		(property "Reference" "#PWR055"
-			(at 162.56 354.33 0)
+		(uuid "1fc94d00-cf33-46f6-a4ae-b91e50f63729")
+		(property "Reference" "C60"
+			(at 105.41 278.1299 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 105.41 280.6699 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap4.7uF_50V"
+			(at 109.22 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+			(at 109.22 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 109.22 283.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17406,16 +19419,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 162.56 351.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 162.56 347.98 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 109.22 283.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17423,17 +19428,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 162.56 347.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 162.56 347.98 0)
+		(property "LCSC PN" "C77096"
+			(at 109.22 283.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17442,12 +19438,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "4cab5df3-790a-4db9-a2f0-9e1fa8934987")
+			(uuid "964edbb6-5163-4571-873c-ef78cfe55a92")
+		)
+		(pin "2"
+			(uuid "a4ab0822-b47c-47b9-b9da-5aa7ec354589")
 		)
 		(instances
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "#PWR055")
+					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -17578,6 +19577,127 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "#PWR0127")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BowelProbe:Cap22uF")
+		(at 231.14 344.17 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "276a2a06-a33e-4443-a18f-bacee91db17a")
+		(property "Reference" "C55"
+			(at 231.14 343.408 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 231.14 346.456 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap22uF"
+			(at 231.14 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRM32ER71E226KE15L_Murata_Electronics.pdf"
+			(at 231.14 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "SMD capacitor X7R(EIA) with capacitance 22uF Tol.10%. Rated voltage 25Vdc 125C"
+			(at 231.14 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRM32ER71E226KE15L_Murata_Electronics.pdf"
+			(at 231.14 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Murata Electronics"
+			(at 231.14 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GRM32ER71E226KE15L"
+			(at 231.14 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRM32ER71E226KE15L/Murata+Electronics+North+America/view-part/"
+			(at 231.14 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C21397"
+			(at 231.14 344.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "57aae905-4256-4b09-adde-72b4254c387c")
+		)
+		(pin "2"
+			(uuid "e190aee1-f10d-4654-b493-33421ed82228")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -18318,6 +20438,143 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "C48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 49.53 279.4 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2d25ce0f-5c25-4e58-9e79-dae8b692529e")
+		(property "Reference" "R28"
+			(at 51.816 275.844 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "30k"
+			(at 51.816 277.622 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BowelProbe:Resistor30k"
+			(at 49.784 278.384 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 200V 250mW 30kΩ Thick Film Resistor ±100ppm/℃ ±5% 1206 Chip Resistor - Surface Mount ROHS"
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order" ""
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pin" ""
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Product Number" "RC1206FR-0730KL"
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C137155"
+			(at 49.53 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2d497631-8b78-4a69-9f22-63a4dea7d844")
+		)
+		(pin "1"
+			(uuid "0faa1795-6582-43bc-a4d8-94f28c984b29")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -19818,6 +22075,162 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 39.37 285.75 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3e5383e9-6d98-43c2-b605-ea6883d09584")
+		(property "Reference" "#PWR0146"
+			(at 39.37 292.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 289.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 285.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 285.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 39.37 285.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "50b18fc1-e962-4085-b0ba-ea245d3d6b37")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0146")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BowelProbe:Cap1uF_50V")
+		(at 204.47 378.46 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3ea457d4-2a70-450b-83df-711c5cb91927")
+		(property "Reference" "C18"
+			(at 200.66 373.3799 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1u"
+			(at 200.66 375.9199 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap1uF_50V"
+			(at 204.47 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/76/1/GRM21BR61C106KE15_01A.pdf"
+			(at 204.47 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 204.47 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 204.47 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C77083"
+			(at 204.47 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0ac28e89-a9fb-4a1f-9cba-f3b35ee9e66a")
+		)
+		(pin "2"
+			(uuid "624c6a5e-fd9c-4e04-8a03-fe0971533c90")
+		)
+		(instances
+			(project ""
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 203.2 293.37 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19947,158 +22360,55 @@
 		)
 	)
 	(symbol
-		(lib_id "BowelProbe:Cap4.7uF")
-		(at 231.14 383.54 270)
+		(lib_id "BowelProbe:Cap4.7uF_50V")
+		(at 152.4 379.73 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "422a2b2a-2c61-4e59-a175-1b2c367854c9")
-		(property "Reference" "C20"
-			(at 228.6 381 90)
+		(uuid "40c4dfa0-ab72-4a31-ace4-19c4f66a2ae3")
+		(property "Reference" "C17"
+			(at 148.59 374.6499 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify right)
 			)
 		)
 		(property "Value" "4.7u"
-			(at 228.6 383.54 90)
+			(at 148.59 377.1899 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify right)
 			)
 		)
-		(property "Footprint" "BowelProbe:Cap4.7uF"
-			(at 231.14 383.54 0)
+		(property "Footprint" "BowelProbe:Cap4.7uF_50V"
+			(at 152.4 379.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71C475KE51-01.pdf"
-			(at 231.14 383.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
+					(italic yes)
 				)
 				(hide yes)
 			)
 		)
-		(property "Description" "16V 4.7uF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 231.14 383.54 0)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+			(at 152.4 379.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
 				(hide yes)
 			)
 		)
-		(property "DigiKey_Part_Number" "490-14466-1-ND"
-			(at 250.19 382.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/GRM21BR71C475KE51L/Murata/view-part/?ref=snap"
-			(at 247.65 382.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description_1" "4.7 µF ±10% 16V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 245.11 382.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MF" "Murata Electronics"
-			(at 242.57 382.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package" "2012 Murata"
-			(at 240.03 382.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/GRM21BR71C475KE51L/Murata/view-part/?ref=eda"
-			(at 237.49 382.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MP" "GRM21BR71C475KE51L"
-			(at 234.95 382.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 231.14 383.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 231.14 383.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 231.14 383.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pin" ""
-			(at 231.14 383.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "GRM21BR71C475KE51L"
-			(at 231.14 383.54 0)
+		(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 152.4 379.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20107,7 +22417,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 231.14 383.54 0)
+			(at 152.4 379.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20115,8 +22425,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC PN" "C408144"
-			(at 231.14 383.54 0)
+		(property "LCSC PN" "C77096"
+			(at 152.4 379.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20125,15 +22435,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "edd4df06-9c7c-4e28-805f-f26d50bdd1dd")
+			(uuid "32a5db0f-97a1-4805-ae24-71b8363b4d8f")
 		)
 		(pin "2"
-			(uuid "d8e317d6-266f-47c1-85bf-321339986576")
+			(uuid "9f1f2941-1c79-48d3-9ef8-ae0e90504524")
 		)
 		(instances
-			(project "bowelProbe"
+			(project ""
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "C20")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -20199,6 +22509,125 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "#PWR0128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BowelProbe:Cap0.1uF_5V")
+		(at 198.12 336.55 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4351699e-6c39-4d8d-8170-8adbb19dd59f")
+		(property "Reference" "C10"
+			(at 200.152 335.788 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 200.406 334.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap0.1uF_5V"
+			(at 198.12 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRM188R71H104KA93D_Murata.pdf"
+			(at 198.12 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 0.10uF Tol. 10%. Rated Voltage: 50Vdc"
+			(at 198.12 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRM188R71H104KA93D_Murata.pdf"
+			(at 198.12 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 198.12 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 198.12 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRM188R71H104KA93D/Murata/view-part/"
+			(at 198.12 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C77055"
+			(at 198.12 336.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c7488ef4-7c85-4d49-93a0-c305d6a5e163")
+		)
+		(pin "2"
+			(uuid "7591b2d8-0da7-48af-a4e1-d8f6c84c79f7")
+		)
+		(instances
+			(project ""
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -20930,176 +23359,6 @@
 		)
 	)
 	(symbol
-		(lib_id "BowelProbe:TLV76050DBZR")
-		(at 182.88 342.9 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "48a35ed4-7226-4fe7-832c-7e48caaaff7e")
-		(property "Reference" "U3"
-			(at 182.88 332.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TLV76050DBZR"
-			(at 182.88 335.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BowelProbe:TLV76050DBZR"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv760.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1782127258879&ref_url=https%253A%252F%252Fwww.ti.com%252Fgeneral%252Fdocs%252Fsuppproductinfo.tsp%253FdistId%253D10%2526gotoUrl%253Dhttps%253A%252F%252Fwww.ti.com%252Flit%252Fgpn%252Ftlv760"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "-40℃~+125℃@(Tj) 1 1.2V@(100mA) 100mA 30V 5V 5mA Fixed Over Current Protection、Over Temperature Protection Positive SOT-23 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MF" "Texas Instruments"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Description_1" "100-mA, 30-V, low-dropout voltage regulator"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Package" "SOT-23-3 Texas Instruments"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Price" "None"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/TLV76050DBZR/Texas+Instruments/view-part/?ref=snap"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "TLV76050DBZR"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/TLV76050DBZR/Texas+Instruments/view-part/?ref=eda"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C2867465"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 182.88 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "297aab2f-d910-4bb4-a76c-191027a06b0d")
-		)
-		(pin "1"
-			(uuid "20be4878-f940-453a-aeec-f52af2934e75")
-		)
-		(pin "3"
-			(uuid "678d84a1-09b4-4092-8288-3d1755aa69d5")
-		)
-		(instances
-			(project ""
-				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 152.4 367.03 270)
 		(mirror x)
@@ -21221,142 +23480,6 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "C16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 156.21 342.9 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4a649224-deb3-4c79-b67b-c69d0b762007")
-		(property "Reference" "C55"
-			(at 157.226 340.614 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1u"
-			(at 155.194 340.614 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BowelProbe:Cap1uF"
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "16V 1uF X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Order" ""
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pin" ""
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "0603YC105JAT2A"
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "KYOCERA AVX"
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C2177011"
-			(at 156.21 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8a07aa89-baf4-4ff7-b2c2-f76f2e084126")
-		)
-		(pin "2"
-			(uuid "fa2e1cb4-202c-4d0e-ad75-0834862ffa3d")
-		)
-		(instances
-			(project "bowelProbe"
-				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -23714,71 +25837,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 347.98 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "60ecc464-f277-4350-bfd9-5cdaf74757a4")
-		(property "Reference" "#PWR057"
-			(at 203.2 354.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 203.2 351.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 347.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 347.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 347.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e3f5e0d9-30b1-4f38-a760-79bc95603770")
-		)
-		(instances
-			(project "bowelProbe"
-				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 156.21 374.65 0)
 		(mirror y)
 		(unit 1)
@@ -24069,199 +26127,6 @@
 			(project ""
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "U13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BowelProbe:Cap4.7uF")
-		(at 152.4 377.19 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "654e36f8-29e9-4e96-8d10-6dfdd5c3c19b")
-		(property "Reference" "C17"
-			(at 149.86 374.65 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 149.86 377.19 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "BowelProbe:Cap4.7uF"
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71C475KE51-01.pdf"
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "16V 4.7uF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey_Part_Number" "490-14466-1-ND"
-			(at 171.45 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/GRM21BR71C475KE51L/Murata/view-part/?ref=snap"
-			(at 168.91 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description_1" "4.7 µF ±10% 16V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 166.37 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MF" "Murata Electronics"
-			(at 163.83 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package" "2012 Murata"
-			(at 161.29 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/GRM21BR71C475KE51L/Murata/view-part/?ref=eda"
-			(at 158.75 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MP" "GRM21BR71C475KE51L"
-			(at 156.21 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pin" ""
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "GRM21BR71C475KE51L"
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C408144"
-			(at 152.4 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d5ff4d21-1b9a-4780-b1e1-bdd50a76fe28")
-		)
-		(pin "2"
-			(uuid "c0acd1f6-600d-4839-838e-0e6eab949763")
-		)
-		(instances
-			(project "bowelProbe"
-				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -24931,6 +26796,72 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 198.12 345.44 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6e312c40-b85c-4d8f-97f1-cf64d560434a")
+		(property "Reference" "#PWR0142"
+			(at 198.12 351.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 198.12 349.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 345.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 345.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 198.12 345.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1f6e00e5-3d32-40b6-b9b5-889634ab5d17")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0142")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 53.34 68.58 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -24989,6 +26920,166 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "#PWR0100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BowelProbe:Inductor4.7u_5V")
+		(at 212.09 340.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "70e1bc99-2a06-45e8-a77a-2bab6b8d3c50")
+		(property "Reference" "L3"
+			(at 212.09 332.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 212.09 335.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BowelProbe:Inductor4.7u_5V"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/SRN4012BTA-4R7M_Bourns.pdf"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "Inductor Power Semi-Shielded Wirewound 4.7uH 20% 100KHz 10Q-Factor Ferrite 2.5A 0.134Ohm DCR 1515 T/R"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SRN4012BTA-4R7M_Bourns.pdf"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Bourns"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1.2mm"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SRN4012BTA-4R7M"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "PARTREV" "06/23"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/SRN4012BTA-4R7M/Bourns/view-part/"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "UNIT" "mm"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C19947622"
+			(at 212.09 340.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c4921821-161c-4fb1-88e4-a494d87ac752")
+		)
+		(pin "1"
+			(uuid "2e7a9068-d297-4668-a272-ef7ac00b4692")
+		)
+		(instances
+			(project ""
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -26559,6 +28650,127 @@
 		)
 	)
 	(symbol
+		(lib_id "BowelProbe:Cap22uF")
+		(at 237.49 344.17 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "83256a50-85e2-418f-9e43-a1a76ac21c16")
+		(property "Reference" "C11"
+			(at 237.49 343.408 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 237.49 346.456 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap22uF"
+			(at 237.49 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRM32ER71E226KE15L_Murata_Electronics.pdf"
+			(at 237.49 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Description" "SMD capacitor X7R(EIA) with capacitance 22uF Tol.10%. Rated voltage 25Vdc 125C"
+			(at 237.49 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRM32ER71E226KE15L_Murata_Electronics.pdf"
+			(at 237.49 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "Murata Electronics"
+			(at 237.49 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GRM32ER71E226KE15L"
+			(at 237.49 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRM32ER71E226KE15L/Murata+Electronics+North+America/view-part/"
+			(at 237.49 342.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C21397"
+			(at 237.49 344.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2d9a31fa-4097-43b5-9cf5-096ff159b04e")
+		)
+		(pin "2"
+			(uuid "257cec23-56ef-49ee-b312-6909df6310f3")
+		)
+		(instances
+			(project ""
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "BowelProbe:LM319MX/NOPB")
 		(at 482.6 140.97 0)
 		(unit 1)
@@ -27005,36 +29217,54 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 204.47 375.92 0)
-		(mirror x)
+		(lib_id "BowelProbe:Cap4.7uF_50V")
+		(at 154.94 344.17 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8cfe42b8-7f89-4156-8779-3244a6dce462")
-		(property "Reference" "C18"
-			(at 201.93 374.6435 0)
+		(uuid "8c77f0c8-4a7a-400f-bcf4-721c35205a7c")
+		(property "Reference" "C58"
+			(at 154.94 346.71 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 154.94 349.504 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap4.7uF_50V"
+			(at 154.94 344.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
-				(justify right)
+				(hide yes)
 			)
 		)
-		(property "Value" "1u"
-			(at 201.93 377.1835 0)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+			(at 154.94 344.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
-				(justify right)
+				(hide yes)
 			)
 		)
-		(property "Footprint" "BowelProbe:Cap1uF"
-			(at 204.47 375.92 0)
+		(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 154.94 344.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27042,8 +29272,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 204.47 375.92 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 154.94 344.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27051,84 +29281,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "16V 1uF X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 204.47 375.92 0)
+		(property "LCSC PN" "C77096"
+			(at 154.94 344.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(property "Purchase-URL" ""
-			(at 204.47 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 204.47 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 204.47 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pin" ""
-			(at 204.47 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "0603YC105JAT2A"
-			(at 204.47 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "KYOCERA AVX"
-			(at 204.47 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C2177011"
-			(at 204.47 375.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3f5cfd50-8909-45d5-8a83-5fa651cc05ad")
 		)
 		(pin "2"
-			(uuid "060d3dd3-6168-4214-beb2-aacf256c90c3")
+			(uuid "af88c7ed-3eee-4bfc-a40e-ff8f385850cf")
+		)
+		(pin "1"
+			(uuid "2be9a6e1-1a69-4f31-b7ee-ad908cb260bd")
 		)
 		(instances
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "C18")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -27890,6 +30061,96 @@
 		)
 	)
 	(symbol
+		(lib_id "BowelProbe:Cap4.7uF_50V")
+		(at 231.14 386.08 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "96331bb9-a73e-47b5-a77c-679ef41a8f42")
+		(property "Reference" "C20"
+			(at 227.33 380.9999 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 227.33 383.5399 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap4.7uF_50V"
+			(at 231.14 386.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+			(at 231.14 386.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 231.14 386.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 231.14 386.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C77096"
+			(at 231.14 386.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d1dcff85-bd76-475f-9098-9f68ae104684")
+		)
+		(pin "2"
+			(uuid "04e4babd-15cd-4aa3-8989-c6c90a135c00")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 495.3 222.25 0)
 		(unit 1)
@@ -28139,6 +30400,96 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "J19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BowelProbe:Cap4.7uF_50V")
+		(at 39.37 281.94 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "99ab2a30-9370-475d-99a5-310d0973fe69")
+		(property "Reference" "C59"
+			(at 35.56 276.8599 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 35.56 279.3999 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap4.7uF_50V"
+			(at 39.37 281.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+			(at 39.37 281.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 39.37 281.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 39.37 281.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C77096"
+			(at 39.37 281.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2d91991e-689c-467a-a160-9dc5a77f5b9c")
+		)
+		(pin "2"
+			(uuid "9e1fc1d4-0043-4330-acb6-52fec3bab18b")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -28527,8 +30878,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 214.63 334.01 270)
-		(mirror x)
+		(at 227.33 346.71 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -28536,7 +30886,7 @@
 		(dnp yes)
 		(uuid "9bc1b95b-e7c6-4379-bc5d-0353e9cdeb8c")
 		(property "Reference" "J21"
-			(at 216.408 331.724 90)
+			(at 229.108 348.996 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28545,7 +30895,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01"
-			(at 212.09 335.2799 90)
+			(at 224.79 345.4401 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28555,7 +30905,7 @@
 			)
 		)
 		(property "Footprint" "BowelProbe:CT3149-2"
-			(at 214.63 334.01 0)
+			(at 227.33 346.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28564,7 +30914,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 214.63 334.01 0)
+			(at 227.33 346.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28573,7 +30923,7 @@
 			)
 		)
 		(property "Description" "01x01 hole to fit wire"
-			(at 214.63 334.01 0)
+			(at 227.33 346.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28582,7 +30932,7 @@
 			)
 		)
 		(property "Order" "https://www.digikey.com/en/products/detail/cal-test-electronics/CT3149-2/5114523?gclsrc=aw.ds&gad_source=1&gad_campaignid=17336967819&gbraid=0AAAAADrbLlgHwoldOY3BTWvIRXP-Ifk7O&gclid=Cj0KCQiAg63LBhDtARIsAJygHZ6--plL5JvhXOV0g7-njs8DvOH5W1-zYAgOYW2KRe7TUxWEWHSgDDMaAp6TEALw_wcB"
-			(at 214.63 334.01 90)
+			(at 227.33 346.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28591,7 +30941,7 @@
 			)
 		)
 		(property "Purchase-URL" ""
-			(at 214.63 334.01 0)
+			(at 227.33 346.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28599,7 +30949,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 214.63 334.01 0)
+			(at 227.33 346.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28607,7 +30957,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 214.63 334.01 0)
+			(at 227.33 346.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28615,7 +30965,7 @@
 			)
 		)
 		(property "Sim.Pin" ""
-			(at 214.63 334.01 0)
+			(at 227.33 346.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28623,7 +30973,7 @@
 			)
 		)
 		(property "Manufacturer Product Number" ""
-			(at 214.63 334.01 0)
+			(at 227.33 346.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28631,7 +30981,7 @@
 			)
 		)
 		(property "LCSC PN" ""
-			(at 214.63 334.01 0)
+			(at 227.33 346.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29326,6 +31676,7 @@
 				(font
 					(size 1.524 1.524)
 				)
+				(hide yes)
 			)
 		)
 		(property "Value" "LT8330"
@@ -29853,33 +32204,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 162.56 342.9 0)
-		(mirror x)
+		(lib_id "power:GND")
+		(at 149.86 359.41 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "aba99b8e-f7d7-48ba-910f-f20075a98df6")
-		(property "Reference" "C10"
-			(at 163.576 340.614 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1u"
-			(at 161.544 340.614 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BowelProbe:Cap1uF"
-			(at 162.56 342.9 0)
+		(uuid "aa3e40d6-d635-44c2-be3c-1a379cf5d84f")
+		(property "Reference" "#PWR0143"
+			(at 149.86 365.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29887,8 +32222,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 162.56 342.9 0)
+		(property "Value" "GND"
+			(at 149.86 363.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 359.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29896,8 +32239,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "16V 1uF X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 162.56 342.9 0)
+		(property "Datasheet" ""
+			(at 149.86 359.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29905,67 +32248,8 @@
 				(hide yes)
 			)
 		)
-		(property "Order" ""
-			(at 162.56 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 162.56 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 162.56 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 162.56 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pin" ""
-			(at 162.56 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "0603YC105JAT2A"
-			(at 162.56 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "KYOCERA AVX"
-			(at 162.56 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C2177011"
-			(at 162.56 342.9 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 149.86 359.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29974,15 +32258,78 @@
 			)
 		)
 		(pin "1"
-			(uuid "e45663fe-ede8-4141-8cf9-ebb54b4b83b3")
-		)
-		(pin "2"
-			(uuid "f1f15271-cbb8-4fd5-8c27-b07450b23bf7")
+			(uuid "69e0f842-cd32-47c3-a794-054161fa4717")
 		)
 		(instances
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "C10")
+					(reference "#PWR0143")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 99.06 290.83 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ab6bc809-37cc-4e63-b7d9-9ccfdb9f3de3")
+		(property "Reference" "#PWR0148"
+			(at 99.06 297.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 99.06 294.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 290.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 290.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 290.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d132fa7b-2061-49f4-bbe8-4265db0cfae8")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -30502,6 +32849,95 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BowelProbe:Cap4.7uF_50V")
+		(at 146.05 344.17 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aeaca5b8-e3a0-413d-b1e0-29dfb1d02eea")
+		(property "Reference" "C56"
+			(at 146.05 346.71 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 146.05 349.504 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap4.7uF_50V"
+			(at 146.05 344.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+			(at 146.05 344.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 146.05 344.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 146.05 344.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C77096"
+			(at 146.05 344.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "01259bc8-bf6a-44e5-bc03-21cfe7776f73")
+		)
+		(pin "1"
+			(uuid "3bafa586-dd9a-4379-9e77-ba79f0822939")
+		)
+		(instances
+			(project ""
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -33362,6 +35798,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 231.14 350.52 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c620f5fe-bd0d-49c1-a47a-409c9fe182d6")
+		(property "Reference" "#PWR0140"
+			(at 231.14 356.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 231.14 354.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 231.14 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0585bb9e-ae50-4fff-82cc-37c1cae9960e")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_02x03_Odd_Even")
 		(at 114.3 132.08 0)
 		(unit 1)
@@ -33613,7 +36115,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 149.86 328.93 0)
+		(at 149.86 323.85 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -33622,7 +36124,7 @@
 		(dnp yes)
 		(uuid "c72005fb-8118-49c9-a5a2-e4bc01b18666")
 		(property "Reference" "J20"
-			(at 155.448 328.93 0)
+			(at 155.448 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33631,7 +36133,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01"
-			(at 148.5901 326.39 90)
+			(at 148.5901 321.31 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33641,7 +36143,7 @@
 			)
 		)
 		(property "Footprint" "BowelProbe:CT3149-2"
-			(at 149.86 328.93 0)
+			(at 149.86 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33650,7 +36152,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 149.86 328.93 0)
+			(at 149.86 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33659,7 +36161,7 @@
 			)
 		)
 		(property "Description" "01x01 hole to fit wire"
-			(at 149.86 328.93 0)
+			(at 149.86 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33668,7 +36170,7 @@
 			)
 		)
 		(property "Order" "https://www.digikey.com/en/products/detail/cal-test-electronics/CT3149-2/5114523?gclsrc=aw.ds&gad_source=1&gad_campaignid=17336967819&gbraid=0AAAAADrbLlgHwoldOY3BTWvIRXP-Ifk7O&gclid=Cj0KCQiAg63LBhDtARIsAJygHZ6--plL5JvhXOV0g7-njs8DvOH5W1-zYAgOYW2KRe7TUxWEWHSgDDMaAp6TEALw_wcB"
-			(at 149.86 328.93 90)
+			(at 149.86 323.85 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33677,7 +36179,7 @@
 			)
 		)
 		(property "Purchase-URL" ""
-			(at 149.86 328.93 0)
+			(at 149.86 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33685,7 +36187,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 149.86 328.93 0)
+			(at 149.86 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33693,7 +36195,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 149.86 328.93 0)
+			(at 149.86 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33701,7 +36203,7 @@
 			)
 		)
 		(property "Sim.Pin" ""
-			(at 149.86 328.93 0)
+			(at 149.86 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33709,7 +36211,7 @@
 			)
 		)
 		(property "Manufacturer Product Number" ""
-			(at 149.86 328.93 0)
+			(at 149.86 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33717,7 +36219,7 @@
 			)
 		)
 		(property "LCSC PN" ""
-			(at 149.86 328.93 0)
+			(at 149.86 323.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35641,6 +38143,95 @@
 		)
 	)
 	(symbol
+		(lib_id "BowelProbe:Cap4.7uF_50V")
+		(at 149.86 349.25 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dad46344-cfee-483b-a30f-1d1cd3f2f92c")
+		(property "Reference" "C57"
+			(at 149.86 351.79 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u"
+			(at 149.86 354.584 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BowelProbe:Cap4.7uF_50V"
+			(at 149.86 349.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+			(at 149.86 349.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 149.86 349.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 149.86 349.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C77096"
+			(at 149.86 349.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "76405fb4-e53b-41a9-a610-4637ba6414cf")
+		)
+		(pin "1"
+			(uuid "e179dcf6-d95a-4d67-a6b3-5ef0666b3132")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 495.3 24.13 180)
 		(unit 1)
@@ -35956,142 +38547,6 @@
 			(project ""
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 208.28 342.9 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "dfb35d02-ea3e-4ced-86af-00c3361d7fe4")
-		(property "Reference" "C56"
-			(at 209.296 340.614 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1u"
-			(at 207.264 340.614 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BowelProbe:Cap1uF"
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "16V 1uF X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Order" ""
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pin" ""
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "0603YC105JAT2A"
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "KYOCERA AVX"
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C2177011"
-			(at 208.28 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "809d96d1-002b-4edc-b0c7-6d11f3b4e62a")
-		)
-		(pin "2"
-			(uuid "357db5ad-d68f-4709-9d14-0218c28fe499")
-		)
-		(instances
-			(project "bowelProbe"
-				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -36470,6 +38925,172 @@
 		)
 	)
 	(symbol
+		(lib_id "BowelProbe:AP63205WU-7")
+		(at 154.94 337.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e4f924f0-fb57-4ae1-bcca-03cd4e41f38d")
+		(property "Reference" "U3"
+			(at 175.26 327.66 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "AP63205WU-7"
+			(at 175.26 330.2 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "BowelProbe:AP63205WU-7"
+			(at 154.94 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
+			(at 154.94 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "-40℃~+85℃@(TA) 1 1.1MHz 22uA 2A 3.8V~32V 5V Buck Built-in Fixed Overcurrent Protection、Light load efficient mode、Cycle-by-cycle current limiting、Hiccup current limiting、EMI optimization (spread spectrum) Step-down type Yes TSOT-23-6 DC-DC Converters ROHS"
+			(at 154.94 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 154.94 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C2071056"
+			(at 154.94 337.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b1b60d0c-277b-4fe2-a331-1e56312e5e9e")
+		)
+		(pin "4"
+			(uuid "c0ece8d4-1f3c-439e-b1f6-ee22fb6e413b")
+		)
+		(pin "5"
+			(uuid "88de8cd2-67ae-4a3d-ac6a-ac36c41b9135")
+		)
+		(pin "6"
+			(uuid "2f63f134-2dba-4946-8af2-58bbfb26f563")
+		)
+		(pin "3"
+			(uuid "facfdbc1-9a52-4189-b364-2c3cf47e8aaf")
+		)
+		(pin "2"
+			(uuid "36c2d8c8-b839-44af-b116-ea788c3af738")
+		)
+		(instances
+			(project ""
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 146.05 356.87 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e5eef453-897f-438c-96d4-8546c7981320")
+		(property "Reference" "#PWR0145"
+			(at 146.05 363.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 146.05 360.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 356.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 356.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 146.05 356.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9ec625d9-3624-47ab-b472-0c93d628f77d")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0145")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 148.59 367.03 270)
 		(mirror x)
@@ -36530,6 +39151,72 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 237.49 350.52 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e884e2e1-bb1b-4229-9060-d4ce31c17f0b")
+		(property "Reference" "#PWR0141"
+			(at 237.49 356.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 237.49 354.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 237.49 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9f104001-038f-4c1d-892a-37b1b1ab6a73")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -36848,33 +39535,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 203.2 342.9 0)
-		(mirror x)
+		(lib_id "power:GND")
+		(at 154.94 356.87 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f05f0142-b84a-4b69-a272-ed696cef1af1")
-		(property "Reference" "C11"
-			(at 204.216 340.614 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1u"
-			(at 202.184 340.614 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BowelProbe:Cap1uF"
-			(at 203.2 342.9 0)
+		(uuid "f08fd0f1-eb39-4133-a4d0-f365aea9b29f")
+		(property "Reference" "#PWR0144"
+			(at 154.94 363.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36882,8 +39553,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 203.2 342.9 0)
+		(property "Value" "GND"
+			(at 154.94 360.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 356.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36891,8 +39570,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "16V 1uF X7R ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 203.2 342.9 0)
+		(property "Datasheet" ""
+			(at 154.94 356.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36900,67 +39579,8 @@
 				(hide yes)
 			)
 		)
-		(property "Order" ""
-			(at 203.2 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 203.2 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 203.2 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 203.2 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pin" ""
-			(at 203.2 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "0603YC105JAT2A"
-			(at 203.2 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "KYOCERA AVX"
-			(at 203.2 342.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC PN" "C2177011"
-			(at 203.2 342.9 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 154.94 356.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36969,15 +39589,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e5a0fec5-7514-4520-bbfa-ae73810bf362")
-		)
-		(pin "2"
-			(uuid "94408794-0dd4-4554-96ef-1220c4e76daa")
+			(uuid "04b9a571-16d9-4a88-a4d2-eef13a316f61")
 		)
 		(instances
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
-					(reference "C11")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -38286,6 +40903,141 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 53.34 283.21 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ff362d04-f8a8-410d-a38d-f5489b2eba8b")
+		(property "Reference" "R29"
+			(at 49.784 283.21 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 51.562 283.21 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BowelProbe:Resistor10k"
+			(at 52.324 282.956 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Order" ""
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pin" ""
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Product Number" "RC0603FR-0710KL"
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC PN" "C98220"
+			(at 53.34 283.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "08d657ab-f9b8-4e02-b69f-fd7a52c2efee")
+		)
+		(pin "1"
+			(uuid "2669a56c-54e8-457a-95dc-2cfdc0e9927f")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "R29")
 					(unit 1)
 				)
 			)
