@@ -1,4 +1,4 @@
-25335587935539208
+25340981373348592
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -378,6 +378,13 @@ BowelProbe
 2
 2
 BowelProbe
+2N7002
+<b>SOT-23</b>
+
+0
+3
+3
+BowelProbe
 AD9833
 
 AD9833BRMZ 
@@ -405,6 +412,13 @@ ATMEGA328P-MUR
 0
 33
 33
+BowelProbe
+BSS84AK_215
+
+BSS84AK_215 
+0
+3
+3
 BowelProbe
 BZT52B12
 
@@ -755,6 +769,13 @@ Resistor300k
 0
 2
 2
+BowelProbe
+SN74LVC1G79DBVR
+
+
+0
+5
+5
 BowelProbe
 SN74LVC1G86DBVR
 

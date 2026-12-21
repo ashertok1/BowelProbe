@@ -614,6 +614,12 @@
         },
         {
           "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
           "label": "Description_1",
           "name": "Description_1",
           "show": false
@@ -764,6 +770,12 @@
         },
         {
           "group_by": false,
+          "label": "UNIT",
+          "name": "UNIT",
+          "show": false
+        },
+        {
+          "group_by": false,
           "label": "DNP",
           "name": "${DNP}",
           "show": true
@@ -785,7 +797,7 @@
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
-      "sort_asc": false,
+      "sort_asc": true,
       "sort_field": "Description"
     },
     "bus_aliases": {},
