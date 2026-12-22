@@ -10157,6 +10157,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(color 0 0 0 1)
 			)
 		)
 		(uuid "e2a6e223-505b-4f41-bd15-5bdddbb46c88")
@@ -17446,7 +17447,7 @@
 				(type color)
 				(color 255 255 0 0.1019607843)
 			)
-			(uuid 122904bd-c6b9-490e-aff9-c54e144e5c5f)
+			(uuid 13631bfd-c71b-4a02-856f-4a82e7cae18d)
 		)
 	)
 	(rule_area
@@ -17463,7 +17464,7 @@
 				(type color)
 				(color 255 0 0 0.1)
 			)
-			(uuid 5b3bcc3b-7517-4603-8d26-9ea97963ea65)
+			(uuid 28a2aa7b-7e01-4484-866f-cb5dabfd14cd)
 		)
 	)
 	(rule_area
@@ -17481,7 +17482,7 @@
 				(type color)
 				(color 0 0 255 0.1019607843)
 			)
-			(uuid 8d2d55ab-f854-459f-9cb7-469d4bdefdc2)
+			(uuid de25acfd-befc-44f7-a602-0b3fefabe736)
 		)
 	)
 	(symbol
