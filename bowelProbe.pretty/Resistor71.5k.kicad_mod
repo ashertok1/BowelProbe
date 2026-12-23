@@ -1,23 +1,179 @@
-
-(footprint RESC2012X60N (layer F.Cu) (tedit 69C16028)
-  (descr "")
-  (attr smd)
-  (fp_text reference REF** (at -0.41 -1.27 0) (layer F.SilkS)
-    (effects (font (size 0.393700787402 0.393700787402) (thickness 0.15)))
-  )
-  (fp_text value RESC2012X60N (at 1.34 1.27 0) (layer F.Fab)
-    (effects (font (size 0.393700787402 0.393700787402) (thickness 0.15)))
-  )
-  (pad 1 smd rect (at -0.955 0.0) (size 0.92 1.38) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
-  (pad 2 smd rect (at 0.955 0.0) (size 0.92 1.38) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
-  (fp_line (start 1.05 0.68) (end -1.05 0.68) (layer F.Fab) (width 0.127))
-  (fp_line (start 1.05 -0.68) (end -1.05 -0.68) (layer F.Fab) (width 0.127))
-  (fp_line (start 1.05 0.68) (end 1.05 -0.68) (layer F.Fab) (width 0.127))
-  (fp_line (start -1.05 0.68) (end -1.05 -0.68) (layer F.Fab) (width 0.127))
-  (fp_line (start -0.17 -0.68) (end 0.17 -0.68) (layer F.SilkS) (width 0.127))
-  (fp_line (start -0.17 0.68) (end 0.17 0.68) (layer F.SilkS) (width 0.127))
-  (fp_line (start -1.665 0.94) (end 1.665 0.94) (layer F.CrtYd) (width 0.05))
-  (fp_line (start -1.665 -0.94) (end 1.665 -0.94) (layer F.CrtYd) (width 0.05))
-  (fp_line (start -1.665 0.94) (end -1.665 -0.94) (layer F.CrtYd) (width 0.05))
-  (fp_line (start 1.665 0.94) (end 1.665 -0.94) (layer F.CrtYd) (width 0.05))
+(footprint "Resistor71.5k"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.41 -1.27 0)
+		(layer "F.SilkS")
+		(uuid "e45809f7-8ed7-48db-9f69-1e972b70fb63")
+		(effects
+			(font
+				(size 0.393701 0.393701)
+				(thickness 0.098425)
+			)
+		)
+	)
+	(property "Value" "RESC2012X60N"
+		(at 1.34 1.27 0)
+		(layer "F.Fab")
+		(uuid "2e521006-cc98-451c-9b3e-2b8b5eb9e100")
+		(effects
+			(font
+				(size 0.393701 0.393701)
+				(thickness 0.098425)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c44bd3a-06a9-4022-a641-5d02df12306f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d47494d-da5e-494a-b263-5c69489a69d1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.17 -0.68)
+		(end 0.17 -0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3b5e0d27-41da-4397-bd0a-932ec342971f")
+	)
+	(fp_line
+		(start -0.17 0.68)
+		(end 0.17 0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c44b9048-664b-4f34-925a-a5e9dc00464c")
+	)
+	(fp_line
+		(start -1.665 -0.94)
+		(end 1.665 -0.94)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6c4bf6ba-6b8a-4f84-985d-7170802448bf")
+	)
+	(fp_line
+		(start -1.665 0.94)
+		(end -1.665 -0.94)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5c3a2e61-b1f3-4f69-b48d-8f728368528e")
+	)
+	(fp_line
+		(start -1.665 0.94)
+		(end 1.665 0.94)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1188facf-d88a-4aa7-8852-43d9655aac8b")
+	)
+	(fp_line
+		(start 1.665 0.94)
+		(end 1.665 -0.94)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b4bac6aa-494c-4c4c-bf97-45e314e2feaf")
+	)
+	(fp_line
+		(start -1.05 0.68)
+		(end -1.05 -0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c65b64f2-7d5e-4e37-8c19-6ce3c2f2ad8a")
+	)
+	(fp_line
+		(start 1.05 -0.68)
+		(end -1.05 -0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6342c3df-04e3-49f0-9857-3cc19a028513")
+	)
+	(fp_line
+		(start 1.05 0.68)
+		(end -1.05 0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "41756c6f-66c6-4ded-81cc-f7c328a69831")
+	)
+	(fp_line
+		(start 1.05 0.68)
+		(end 1.05 -0.68)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7de153be-cd2a-43bd-a160-a1a9cf7966c3")
+	)
+	(pad "1" smd rect
+		(at -0.955 0)
+		(size 0.92 1.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "4dab6d70-9291-4ab6-ad03-477406e5068f")
+	)
+	(pad "2" smd rect
+		(at 0.955 0)
+		(size 0.92 1.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "a0b07a6b-c705-4fcf-abd9-27079fc3f5db")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/bowelProbe_3D/Resistor71.5k.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
 )

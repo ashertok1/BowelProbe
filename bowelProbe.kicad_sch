@@ -10857,16 +10857,8 @@
 		(uuid "03f4aba0-48f9-4c49-b52b-ff87542779cb")
 	)
 	(no_connect
-		(at 24.13 140.97)
-		(uuid "2339c1b6-bf24-4dd2-b8ef-27e478e5337e")
-	)
-	(no_connect
 		(at 457.2 148.59)
 		(uuid "241708cd-8b59-4bb6-8868-af8a4622a2f6")
-	)
-	(no_connect
-		(at 24.13 151.13)
-		(uuid "662b1503-5079-43b8-bfcd-3e8a42d988a0")
 	)
 	(no_connect
 		(at 474.98 148.59)
@@ -10875,10 +10867,6 @@
 	(no_connect
 		(at 457.2 146.05)
 		(uuid "c35ee6e3-2e0d-4160-8952-080676b68191")
-	)
-	(no_connect
-		(at 21.59 151.13)
-		(uuid "c8df0d68-2ffb-4451-9ee0-c71288b4eb08")
 	)
 	(no_connect
 		(at 344.17 167.64)
@@ -17348,18 +17336,19 @@
 	(rule_area
 		(polyline
 			(pts
-				(xy 339.09 13.97) (xy 339.09 111.76) (xy 500.38 111.76) (xy 500.38 59.69) (xy 558.8 59.69) (xy 558.8 13.97)
+				(xy 13.97 13.97) (xy 13.97 166.37) (xy 57.15 166.37) (xy 57.15 158.75) (xy 93.98 158.75) (xy 93.98 147.32)
+				(xy 138.43 147.32) (xy 138.43 13.97)
 			)
 			(stroke
 				(width 0)
 				(type solid)
-				(color 255 255 0 0.1019607843)
+				(color 0 0 255 0.1019607843)
 			)
 			(fill
 				(type color)
-				(color 255 255 0 0.1019607843)
+				(color 0 0 255 0.1019607843)
 			)
-			(uuid 48b6fb5d-9fb4-4737-bc0e-848a84438aff)
+			(uuid 255af7b0-c47c-4c09-a8fd-d868bb034163)
 		)
 	)
 	(rule_area
@@ -17376,25 +17365,24 @@
 				(type color)
 				(color 255 0 0 0.1)
 			)
-			(uuid 932930fa-2e4a-48c5-899a-dd5ef1c960af)
+			(uuid d87a9639-f399-4c2c-b8f3-5864118cc60f)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 13.97 13.97) (xy 13.97 166.37) (xy 57.15 166.37) (xy 57.15 158.75) (xy 93.98 158.75) (xy 93.98 147.32)
-				(xy 138.43 147.32) (xy 138.43 13.97)
+				(xy 339.09 13.97) (xy 339.09 111.76) (xy 500.38 111.76) (xy 500.38 59.69) (xy 558.8 59.69) (xy 558.8 13.97)
 			)
 			(stroke
 				(width 0)
 				(type solid)
-				(color 0 0 255 0.1019607843)
+				(color 255 255 0 0.1019607843)
 			)
 			(fill
 				(type color)
-				(color 0 0 255 0.1019607843)
+				(color 255 255 0 0.1019607843)
 			)
-			(uuid 9a80f120-5e07-403e-8f79-253703c9b0fa)
+			(uuid dddbc893-3253-47f8-8b47-09b655ea331b)
 		)
 	)
 	(symbol
@@ -17944,6 +17932,71 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "#PWR0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 21.59 151.13 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "067af870-42ab-4176-99e1-03b9db39af07")
+		(property "Reference" "#PWR0154"
+			(at 21.59 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 147.828 0)
+			(effects
+				(font
+					(size 0.75 0.75)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 21.59 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "15c8585c-565f-4c21-9646-01cec106694d")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -21017,6 +21070,71 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "#PWR0123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 24.13 151.13 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "281f5515-2fcb-489a-b328-607a5a979971")
+		(property "Reference" "#PWR0155"
+			(at 24.13 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 24.13 147.828 0)
+			(effects
+				(font
+					(size 0.75 0.75)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ae80a45c-ca3e-40ad-ac09-a29073b05120")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -33760,6 +33878,72 @@
 			(project "bowelProbe"
 				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
 					(reference "J27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 24.13 140.97 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a7732d5c-1444-4ed5-9cce-c97168d48ff5")
+		(property "Reference" "#PWR0156"
+			(at 24.13 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 24.13 144.272 0)
+			(effects
+				(font
+					(size 0.75 0.75)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1892df07-8380-4a98-a155-2dc440de4a76")
+		)
+		(instances
+			(project "bowelProbe"
+				(path "/b054b76f-bc06-48fe-994a-b07fc1433235"
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)

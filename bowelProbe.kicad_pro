@@ -529,7 +529,7 @@
       "idf": "",
       "netlist": "./",
       "plot": "HFSSsim/",
-      "pos_files": "PCBA_Files/bowelProb-PickAndPlace(Rev1)",
+      "pos_files": "PCBA_Files/bowelProbe-PickAndPlace(Rev2)",
       "specctra_dsn": "",
       "step": "bowelProbe.step",
       "svg": "",
@@ -543,7 +543,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "PCBA_Files/bowelProbeBOM_Rev1.csv",
+    "bom_export_filename": "PCBA_Files/bowelProbeBOM_Rev2.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
